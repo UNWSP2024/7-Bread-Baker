@@ -1,3 +1,8 @@
+# Name: Ariana Fafach
+# Date: 3/6/2026
+# Title: Program #2: Larger than n
+
+
 # Program #2: Larger than n
 # In a program, write a function (with NO output) that accepts two arguments: number n, and a list.
 # Assume that the list contains numbers.
@@ -29,7 +34,11 @@ def main():
 # in the list that are greater than the number.
 def display_larger_than_n_list(n, n_list):
     # Write your code to display all of the numbers in the list that are greater than then number n. below
-    print('In display_larger_than_n_list')
+    
+    # Make a list of every number greater than n in number_list
+    numbers_greater_than_n = [i for i in n_list if i > n]
+    # Display the list made above:
+    print(numbers_greater_than_n)
         
 # Call the main function.
 if __name__ == '__main__':
